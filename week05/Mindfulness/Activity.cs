@@ -37,7 +37,13 @@ public class Activity
     public void DisplayEndingMessage()
     {
         Console.WriteLine();
+
         Console.WriteLine("Well done!");
+
+        ShowSpinner(3);
+
+        Console.WriteLine();
+
         Console.WriteLine($"You have completed another {_duration} seconds of the {_name}.");
 
         // Shows a spinner before finishing.
@@ -50,10 +56,10 @@ public class Activity
         // Characters used to create the spinning animation.
         List<string> animationStrings = new List<string>();
 
-        animationStrings.Add(".");
-        animationStrings.Add("..");
-        animationStrings.Add("...");
-        animationStrings.Add("....");
+        animationStrings.Add("|");
+        animationStrings.Add("/");
+        animationStrings.Add("-");
+        animationStrings.Add("\\");
 
         // Calculate when the animation should stop.
         DateTime startTime = DateTime.Now;
@@ -70,7 +76,7 @@ public class Activity
             Thread.Sleep(250);
 
             // Erase the previous character.
-            Console.Write("\r    \r");
+            Console.Write("\b \b");
 
             // Move to the next animation character.
             i++;

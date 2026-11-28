@@ -104,8 +104,8 @@ public class ListingActivity : Activity
         Console.WriteLine();
 
         // Adding the Listing Activity Countdown
-        Console.WriteLine("You may begin in...");
-        ShowCountDown(5);
+        Console.Write("You may begin in...");
+        ShowCountDown(6);
 
         Console.WriteLine();
         Console.WriteLine("Start Listing!");

@@ -17,8 +17,11 @@ public class BreathingActivity : Activity
     // Controls the entire breathing activity.
     public void Run()
     {
+        Console.WriteLine();
+
         // Display the welcome message and ask for the session duration.
         DisplayStartingMessage();
+
 
         // Prepare the user before beginning.
         Console.WriteLine("Get ready...");
@@ -32,16 +35,23 @@ public class BreathingActivity : Activity
         {
             // Guide the user to breathe in.
             Console.WriteLine();
-            Console.WriteLine("Breathe in...");
+
+            Console.Write("Breathe in...");
             ShowCountDown(3);
 
+            Console.WriteLine();
+
             // Guide the user to breathe out.
-            Console.WriteLine("Breathe out...");
+            Console.Write("Okay Breathe out...");
             ShowCountDown(3);
+            Console.WriteLine();
+
         }
 
         // Display the completion message.
         DisplayEndingMessage();
+
+
     }
 }
 

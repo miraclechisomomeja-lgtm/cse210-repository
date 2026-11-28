@@ -47,8 +47,8 @@ class Program
             {
 
                 BreathingActivity breathingActivity = new BreathingActivity();
-                Console.WriteLine();
                 breathingActivity.Run();
+
                 breathingCount++;
             }
 

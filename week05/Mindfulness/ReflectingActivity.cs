@@ -40,21 +40,21 @@ public class ReflectingActivity : Activity
         _prompts.Add("Think of a time when you taught someone something new.");
 
         // Add reflection questions.
-        _questions.Add("What made you decide to act?");
-        _questions.Add("Who else was affected by what you did?");
-        _questions.Add("What was the hardest part of this experience?");
-        _questions.Add("Was there anything that surprised you?");
-        _questions.Add("How did other people react?");
-        _questions.Add("What would you do differently if it happened again?");
-        _questions.Add("What strengths did you draw on in that moment?");
-        _questions.Add("How has this experience shaped the way you treat others?");
-        _questions.Add("What advice would you give someone facing a similar situation?");
-        _questions.Add("How did this experience change your perspective?");
-        _questions.Add("What part of this experience are you most proud of?");
-        _questions.Add("Who helped you or inspired you along the way?");
-        _questions.Add("How did you feel before you took action?");
-        _questions.Add("What values guided your choices?");
-        _questions.Add("How can you apply what you learned to other areas of your life?");
+        _questions.Add("> What made you decide to act?");
+        _questions.Add("> Who else was affected by what you did?");
+        _questions.Add("> What was the hardest part of this experience?");
+        _questions.Add("> Was there anything that surprised you?");
+        _questions.Add("> How did other people react?");
+        _questions.Add("> What would you do differently if it happened again?");
+        _questions.Add("> What strengths did you draw on in that moment?");
+        _questions.Add("> How has this experience shaped the way you treat others?");
+        _questions.Add("> What advice would you give someone facing a similar situation?");
+        _questions.Add("> How did this experience change your perspective?");
+        _questions.Add("> What part of this experience are you most proud of?");
+        _questions.Add("> Who helped you or inspired you along the way?");
+        _questions.Add("> How did you feel before you took action?");
+        _questions.Add("> What values guided your choices?");
+        _questions.Add("> How can you apply what you learned to other areas of your life?");
     }
 
     // Selects and returns a random reflection prompt.
@@ -82,7 +82,6 @@ public class ReflectingActivity : Activity
     // Displays a random reflection prompt to the user.
     public void DisplayPrompt()
     {
-        Console.WriteLine();
         Console.WriteLine("Consider the following prompt:");
         Console.WriteLine();
         Console.WriteLine($"--- {GetRandomPrompt()} ---");
@@ -101,13 +100,17 @@ public class ReflectingActivity : Activity
 
         while (DateTime.Now < endTime)
         {
+
+            Console.WriteLine();
+
             // Display a random question.
-            Console.WriteLine(GetRandomQuestion());
+            Console.Write(GetRandomQuestion());
+            Console.Write(" ");
 
             // Give the user time to reflect before the next question.
             ShowSpinner(5);
 
-            Console.WriteLine();
+
         }
     }
 
@@ -121,17 +124,23 @@ public class ReflectingActivity : Activity
         Console.WriteLine("Get ready...");
         ShowSpinner(3);
 
+        Console.WriteLine();
+
         // Display a reflection prompt.
         DisplayPrompt();
 
         // Introduce the reflection questions.
-        Console.WriteLine("Now ponder on each of the following questions...");
-        ShowSpinner(5);
+        Console.WriteLine("Now ponder on each of the following questions as they related to this experience");
+        Console.Write("You may begin in...");
+        ShowCountDown(5);
 
         Console.WriteLine();
 
         // Display random questions.
         DisplayQuestions();
+
+        Console.WriteLine();
+
 
         // Display the completion message.
         DisplayEndingMessage();
