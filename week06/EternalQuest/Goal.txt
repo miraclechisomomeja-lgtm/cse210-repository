@@ -1,3 +1,2 @@
-0
-SimpleGoal|read a book|read a book every morning|500|False
-EternalGoal|Bible reading|Reading bible early morning|500
+1000
+SimpleGoal|read a book|read book everyday|1000|True
