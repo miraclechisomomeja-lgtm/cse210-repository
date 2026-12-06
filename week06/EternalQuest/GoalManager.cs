@@ -198,14 +198,14 @@ public class GoalManager
 
         if (currentLevel != previousLevel)
         {
-            ShowLevelUpCelebration(currentLevel);
+            Console.WriteLine($"\nLevel up! You are now {currentLevel}.");
         }
     }
 
     // Saves the player's score and goals to a file
     public void SaveGoals()
     {
-        Console.Write("What is the filename for the goal file? ");
+        Console.Write("\nWhat is the filename for the goal file? ");
         string filename = Console.ReadLine();
 
         using (StreamWriter outputFile = new StreamWriter(filename))
@@ -218,18 +218,18 @@ public class GoalManager
             }
         }
 
-        Console.WriteLine("Goals saved successfully!");
+        Console.WriteLine("\nGoals saved successfully!");
     }
 
     // Loads the player's score and goals from a file
     public void LoadGoals()
     {
-        Console.Write("What is the filename for the goal file? ");
+        Console.Write("\nWhat is the filename for the goal file? ");
         string filename = Console.ReadLine();
 
         if (!File.Exists(filename))
         {
-            Console.WriteLine("File not found.");
+            Console.WriteLine("\nFile not found.");
             return;
         }
 
@@ -286,7 +286,7 @@ public class GoalManager
             }
         }
 
-        Console.WriteLine("Goals loaded successfully!");
+        Console.WriteLine("\nGoals loaded successfully!");
     }
 
     // Starts the Eternal Quest program
@@ -335,11 +335,11 @@ public class GoalManager
             }
             else if (choice == "6")
             {
-                Console.WriteLine("Thank you for playing Eternal Quest!");
+                Console.WriteLine("\nThank you for playing Eternal Quest!");
             }
             else
             {
-                Console.WriteLine("Invalid choice. Please try again.");
+                Console.WriteLine("\nInvalid choice. Please try again.");
             }
         }
     }

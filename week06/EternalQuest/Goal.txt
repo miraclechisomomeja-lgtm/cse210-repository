@@ -1,2 +1,3 @@
-1000
-SimpleGoal|read a book|read book everyday|1000|True
+0
+EternalGoal|dhgohshgodlj|sjglhogijjig|300
+ChecklistGoal|hkklklhpp/|rijhigproj|200|0|1|400
